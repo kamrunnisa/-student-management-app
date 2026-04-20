@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Graduation Cap Base -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M8,32 L40,32 L40,36 L8,36 Z" />
+    
+    <!-- Cap Top -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M6,28 L42,28 L42,32 L6,32 Z" />
+    
+    <!-- Tassel -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M36,28 L40,28 L40,38 L36,38 Z" />
+    
+    <!-- Tassel String -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="1.5"
+        android:pathData="M38,28 L38,35" />
+    
+    <!-- Star on Cap -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M24,20 L25,23 L28,23 L26,25 L27,28 L24,26 L21,28 L22,25 L20,23 L23,23 Z" />
+    
+    <!-- Book -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,36 L30,36 L30,42 L18,42 Z" />
+    
+    <!-- Book Pages -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M19,37 L29,37 L29,41 L19,41 Z" />
+    
+    <!-- Book Binding -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M18,36 L19,36 L19,42 L18,42 Z" />
+    
+</vector>

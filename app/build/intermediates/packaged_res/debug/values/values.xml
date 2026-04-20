@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="accent_color">#FF4081</color>
+    <color name="background_color">#F5F5F5</color>
+    <color name="black">#000000</color>
+    <color name="divider_color">#BDBDBD</color>
+    <color name="primary_color">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_text">#212121</color>
+    <color name="secondary_text">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_student">Add Student</string>
+    <string name="add_teacher">Add Teacher</string>
+    <string name="admin">Admin</string>
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="announcement_content">Announcement Content</string>
+    <string name="announcement_title">Announcement Title</string>
+    <string name="app_name">LearnSphere</string>
+    <string name="attempt_quiz">Attempt Quiz</string>
+    <string name="average_performance">Average Performance</string>
+    <string name="college_name">RTE\'S Rural Engineering College, Hulkoti</string>
+    <string name="conduct_quiz">Conduct Quiz</string>
+    <string name="content">Content</string>
+    <string name="create_quiz">Create Quiz</string>
+    <string name="description">Description</string>
+    <string name="email">Email</string>
+    <string name="file_selected">File Selected</string>
+    <string name="gcm_defaultSenderId" translatable="false">123456789</string>
+    <string name="google_api_key" translatable="false">AIzaSyDummyKeyForDemo123456789</string>
+    <string name="google_app_id" translatable="false">1:123456789:android:abcdef123456</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDummyKeyForDemo123456789</string>
+    <string name="google_storage_bucket" translatable="false">learnsphere-rte.appspot.com</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="name">Name</string>
+    <string name="next">Next</string>
+    <string name="note_title">Note Title</string>
+    <string name="password">Password</string>
+    <string name="performance_analytics">Performance Analytics</string>
+    <string name="performance_trend">Performance Trend</string>
+    <string name="post_announcement">Post Announcement</string>
+    <string name="post_announcements">Post Announcements</string>
+    <string name="project_id" translatable="false">learnsphere-rte</string>
+    <string name="quiz">Quiz</string>
+    <string name="quiz_title">Quiz Title</string>
+    <string name="roll_number">Roll Number</string>
+    <string name="select_pdf_file">Select PDF File</string>
+    <string name="select_role">Select Role:</string>
+    <string name="student">Student</string>
+    <string name="student_class">Class</string>
+    <string name="student_dashboard">Student Dashboard</string>
+    <string name="student_performance_overview">Student Performance Overview</string>
+    <string name="subject">Subject</string>
+    <string name="submit">Submit</string>
+    <string name="teacher">Teacher</string>
+    <string name="teacher_dashboard">Teacher Dashboard</string>
+    <string name="title">Title</string>
+    <string name="total_students">Total Students</string>
+    <string name="upload_note">Upload Note</string>
+    <string name="upload_notes">Upload Notes</string>
+    <string name="view_attendance">View Attendance</string>
+    <string name="view_notes">View Notes</string>
+    <string name="view_performance">View Performance</string>
+    <style name="Theme.LearnSphere" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/primary_color</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <item name="colorSecondary">@color/accent_color</item>
+        <item name="colorSecondaryVariant">@color/accent_color</item>
+        <item name="colorOnSecondary">@color/black</item>
+        
+        <item name="android:statusBarColor" ns1:targetApi="l">?attr/colorPrimaryVariant</item>
+        
+    </style>
+</resources>

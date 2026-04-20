@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.rtes.learnsphere.app-mergeDebugResources-51:/values-v18/values-v18.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\caches\\transforms-4\\da11580738fdacc767ea5920c96dd404\\transformed\\appcompat-1.6.1\\res\\values-v18\\values-v18.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "48",
+                        "endOffsets": "99"
+                    }
+                }
+            ]
+        }
+    ]
+}

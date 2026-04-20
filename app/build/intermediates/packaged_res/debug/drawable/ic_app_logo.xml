@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M60,60m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0" />
+    
+    <!-- Inner Circle -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M60,60m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0" />
+    
+    <!-- Graduation Cap -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,45 L90,45 L90,50 L30,50 Z" />
+    
+    <!-- Cap Top -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,40 L95,40 L95,45 L25,45 Z" />
+    
+    <!-- Tassel -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M85,40 L90,40 L90,55 L85,55 Z" />
+    
+    <!-- Tassel String -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2"
+        android:pathData="M87,40 L87,50" />
+    
+    <!-- Star -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M60,25 L62,30 L67,30 L63,33 L65,38 L60,35 L55,38 L57,33 L53,30 L58,30 Z" />
+    
+    <!-- Book -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,65 L75,65 L75,75 L45,75 Z" />
+    
+    <!-- Book Pages -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M47,67 L73,67 L73,73 L47,73 Z" />
+    
+    <!-- Book Binding -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M45,65 L47,65 L47,75 L45,75 Z" />
+    
+    <!-- "LS" Text -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M50,80 L50,90 L55,90 L55,80 Z" />
+    
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M50,80 L50,85 L55,85 L55,80 Z" />
+    
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M50,85 L50,90 L55,90 L55,85 Z" />
+    
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M60,80 L60,90 L65,90 L65,80 Z" />
+    
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M60,80 L60,85 L65,85 L65,80 Z" />
+    
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M60,85 L60,90 L65,90 L65,85 Z" />
+    
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M60,80 L65,80 L65,90 L60,90 Z" />
+    
+</vector>

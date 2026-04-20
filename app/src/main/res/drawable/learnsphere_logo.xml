@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    
+    <!-- Background -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M0,0 L200,0 L200,120 L0,120 Z" />
+    
+    <!-- Main Figure (Graduation Cap Person) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M40,80 L40,100 L50,100 L50,80 Z" />
+    
+    <!-- Head -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M42,70 L48,70 L48,80 L42,80 Z" />
+    
+    <!-- Graduation Cap -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M38,65 L52,65 L52,70 L38,70 Z" />
+    
+    <!-- Cap Top -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M35,65 L55,65 L55,70 L35,70 Z" />
+    
+    <!-- Tassel -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M50,65 L55,65 L55,75 L50,75 Z" />
+    
+    <!-- Tassel String -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="1"
+        android:pathData="M52,65 L52,70" />
+    
+    <!-- Raised Arm -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M50,75 L55,75 L55,85 L50,85 Z" />
+    
+    <!-- Large Star -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M70,50 L75,60 L85,60 L77,67 L80,77 L70,72 L60,77 L63,67 L55,60 L65,60 Z" />
+    
+    <!-- Small Star -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M55,75 L56,78 L59,78 L57,80 L58,83 L55,81 L52,83 L53,80 L51,78 L54,78 Z" />
+    
+    <!-- Text Background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M90,90 L190,90 L190,110 L90,110 Z" />
+    
+    <!-- Text "LEARN SPHERE" -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M95,95 L95,105 L98,105 L98,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M100,95 L100,105 L103,105 L103,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M105,95 L105,105 L108,105 L108,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M110,95 L110,105 L113,105 L113,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M115,95 L115,105 L118,105 L118,95 Z" />
+    
+    <!-- SPHERE text -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M125,95 L125,105 L128,105 L128,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M130,95 L130,105 L133,105 L133,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M135,95 L135,105 L138,105 L138,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M140,95 L140,105 L143,105 L143,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M145,95 L145,105 L148,105 L148,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M150,95 L150,105 L153,105 L153,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M155,95 L155,105 L158,105 L158,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M160,95 L160,105 L163,105 L163,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M165,95 L165,105 L168,105 L168,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M170,95 L170,105 L173,105 L173,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M175,95 L175,105 L178,105 L178,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M180,95 L180,105 L183,105 L183,95 Z" />
+    
+    <path
+        android:fillColor="#212121"
+        android:pathData="M185,95 L185,105 L188,105 L188,95 Z" />
+    
+</vector>

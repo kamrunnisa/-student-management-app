@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LearnSphere</string>
+    <string name="college_name">RTE\'S Rural Engineering College, Hulkoti</string>
+    
+    <!-- Login -->
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="select_role">Select Role:</string>
+    <string name="admin">Admin</string>
+    <string name="teacher">Teacher</string>
+    <string name="student">Student</string>
+    
+    <!-- Admin -->
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="add_teacher">Add Teacher</string>
+    <string name="post_announcements">Post Announcements</string>
+    
+    <!-- Teacher -->
+    <string name="teacher_dashboard">Teacher Dashboard</string>
+    <string name="add_student">Add Student</string>
+    <string name="upload_notes">Upload Notes</string>
+    <string name="conduct_quiz">Conduct Quiz</string>
+    <string name="view_performance">View Performance</string>
+    
+    <!-- Student -->
+    <string name="student_dashboard">Student Dashboard</string>
+    <string name="view_attendance">View Attendance</string>
+    <string name="view_notes">View Notes</string>
+    <string name="attempt_quiz">Attempt Quiz</string>
+    
+    <!-- Common -->
+    <string name="logout">Logout</string>
+    <string name="name">Name</string>
+    <string name="subject">Subject</string>
+    <string name="roll_number">Roll Number</string>
+    <string name="student_class">Class</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="content">Content</string>
+    
+    <!-- Quiz -->
+    <string name="quiz">Quiz</string>
+    <string name="quiz_title">Quiz Title</string>
+    <string name="create_quiz">Create Quiz</string>
+    <string name="next">Next</string>
+    <string name="submit">Submit</string>
+    
+    <!-- Performance -->
+    <string name="performance_analytics">Performance Analytics</string>
+    <string name="total_students">Total Students</string>
+    <string name="average_performance">Average Performance</string>
+    <string name="student_performance_overview">Student Performance Overview</string>
+    <string name="performance_trend">Performance Trend</string>
+    
+    <!-- Announcements -->
+    <string name="post_announcement">Post Announcement</string>
+    <string name="announcement_title">Announcement Title</string>
+    <string name="announcement_content">Announcement Content</string>
+    
+    <!-- Notes -->
+    <string name="note_title">Note Title</string>
+    <string name="select_pdf_file">Select PDF File</string>
+    <string name="upload_note">Upload Note</string>
+    <string name="file_selected">File Selected</string>
+</resources>
