@@ -4,20 +4,20 @@
         "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\drawable\\ic_settings_gear.xml"
     },
     {
-        "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\drawable_button_secondary_modern.xml.flat",
-        "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\drawable\\button_secondary_modern.xml"
-    },
-    {
         "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\drawable_edit_text_background.xml.flat",
         "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\drawable\\edit_text_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\drawable_button_secondary_modern.xml.flat",
+        "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\drawable\\button_secondary_modern.xml"
     },
     {
         "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\layout_activity_main.xml.flat",
         "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\layout\\activity_main.xml"
     },
     {
-        "merged": "com.rtes.learnsphere.app-merged_res-53:/layout_activity_admin.xml.flat",
-        "source": "com.rtes.learnsphere.app-main-55:/layout/activity_admin.xml"
+        "merged": "com.rtes.learnsphere.app-merged_res-53:/layout_activity_upload_notes.xml.flat",
+        "source": "com.rtes.learnsphere.app-main-55:/layout/activity_upload_notes.xml"
     },
     {
         "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\layout_activity_teacher_student_performance.xml.flat",
@@ -52,12 +52,12 @@
         "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\layout\\item_question_creation.xml"
     },
     {
-        "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\drawable_ic_announcement.xml.flat",
-        "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\drawable\\ic_announcement.xml"
-    },
-    {
         "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\layout_activity_admin.xml.flat",
         "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\layout\\activity_admin.xml"
+    },
+    {
+        "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\drawable_ic_announcement.xml.flat",
+        "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\drawable\\ic_announcement.xml"
     },
     {
         "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\layout_activity_announcement.xml.flat",
@@ -70,10 +70,6 @@
     {
         "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\drawable_ic_notes.xml.flat",
         "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\drawable\\ic_notes.xml"
-    },
-    {
-        "merged": "com.rtes.learnsphere.app-merged_res-53:/layout_activity_students_list.xml.flat",
-        "source": "com.rtes.learnsphere.app-main-55:/layout/activity_students_list.xml"
     },
     {
         "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\drawable_ic_quiz.xml.flat",
@@ -128,6 +124,10 @@
         "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\xml\\network_security_config.xml"
     },
     {
+        "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\layout_activity_teachers_list.xml.flat",
+        "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\layout\\activity_teachers_list.xml"
+    },
+    {
         "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\drawable_ic_admin_panel.xml.flat",
         "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\drawable\\ic_admin_panel.xml"
     },
@@ -152,8 +152,8 @@
         "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\drawable\\ic_analytics_chart.xml"
     },
     {
-        "merged": "com.rtes.learnsphere.app-merged_res-53:/layout_activity_teachers_list.xml.flat",
-        "source": "com.rtes.learnsphere.app-main-55:/layout/activity_teachers_list.xml"
+        "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\layout_activity_students_list.xml.flat",
+        "source": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-main-55:\\layout\\activity_students_list.xml"
     },
     {
         "merged": "C:\\Users\\kamrunnisa m m\\Downloads\\college-management-main\\daemon\\8.7\\com.rtes.learnsphere.app-merged_res-53:\\drawable_ic_performance_trend.xml.flat",
